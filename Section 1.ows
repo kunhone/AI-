@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<scheme version="2.0" title="" description="">
+	<nodes>
+		<node id="0" name="File" qualified_name="Orange.widgets.data.owfile.OWFile" project_name="Orange3" version="" title="File" position="(-890.0, 38.0)" />
+		<node id="1" name="Box Plot" qualified_name="Orange.widgets.visualize.owboxplot.OWBoxPlot" project_name="Orange3" version="" title="Box Plot" position="(-740.0, 38.0)" />
+		<node id="2" name="Distributions" qualified_name="Orange.widgets.visualize.owdistributions.OWDistributions" project_name="Orange3" version="" title="Distributions" position="(-740.0, 188.0)" />
+	</nodes>
+	<links>
+		<link id="0" source_node_id="0" sink_node_id="1" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+		<link id="1" source_node_id="0" sink_node_id="2" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+	</links>
+	<annotations>
+		<text id="0" type="text/plain" rect="(-922.0, 251.0, 1028.0, 210.0)" font-family="맑은 고딕" font-size="16">Q1) The average tip of the data is 2.9983±1.381 based on Box plot analysis.
+Q2) The average total_bill is 19.7859±8.884 based on Box plot analysis.
+Q3) Saturday has the highest count of transactions based on the distributions.
+Q4) Dinner time is the highest count of transactions based on the distributions.
+Q5) Male customers tend to leave higher tips than female customers based on the Box plot. Also, male customers account for approximately 65% of the total tips while female customers account for 35% of the total tips.
+Q6) Customers visiting at dinner time tend to leave higher tips than lunch time based on the Box plot.
+Also, customers visiting at dinner time account for approximately 70% of the total tips while customers visiting at lunch time 
+account for 30% of the total tips.</text>
+	</annotations>
+	<thumbnail />
+	<node_properties>
+		<properties node_id="0" format="pickle">gASVqQgAAAAAAAB9lCiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjAxyZWNlbnRfcGF0aHOUXZQojB5v
+cmFuZ2V3aWRnZXQudXRpbHMuZmlsZWRpYWxvZ3OUjApSZWNlbnRQYXRolJOUKYGUfZQojAdhYnNw
+YXRolIwlQzovVXNlcnMv7JuQ7Zi46rK9L0Rvd25sb2Fkcy90aXBzLmNzdpSMBnByZWZpeJROjAdy
+ZWxwYXRolE6MBXRpdGxllIwAlIwFc2hlZXSUaA6MC2ZpbGVfZm9ybWF0lE51YmgGKYGUfZQoaAmM
+MkM6L1VzZXJzL+ybkO2YuOqyvS9Eb3dubG9hZHMvc2FsYXJ5X2RhdGFfc21hbGwuY3N2lGgLTmgM
+TmgNaA5oD2gOaBBOdWJoBimBlH2UKGgJjCtDOi9Vc2Vycy/sm5DtmLjqsr0vRG93bmxvYWRzL2Nv
+bG9yX2RhdGEuY3N2lGgLTmgMTmgNaA5oD2gOaBBOdWJoBimBlH2UKGgJjDRDOi9Vc2Vycy/sm5Dt
+mLjqsr0vRG93bmxvYWRzL2N1c3RvbWVyX2RhdGFfc21hbGwuY3N2lGgLTmgMTmgNaA5oD2gOaBBO
+dWJoBimBlH2UKGgJjFtDOi9Vc2Vycy/sm5DtmLjqsr0vQXBwRGF0YS9Mb2NhbC9Qcm9ncmFtcy9P
+cmFuZ2UvTGliL3NpdGUtcGFja2FnZXMvT3JhbmdlL2RhdGFzZXRzL2lyaXMudGFilGgLjA9zYW1w
+bGUtZGF0YXNldHOUaAyMCGlyaXMudGFilGgNaA5oD2gOaBBOdWJoBimBlH2UKGgJjH5FOi9IVUZT
+L09uZURyaXZlIC0g7ZWc6rWt7Jm46rWt7Ja064yA7ZWZ6rWQL0Zyb21fRHJvcGJveC8yMDI1XzAx
+X1NwcmluZ18vTVRJIFVLUC9kYXRhc2V0L1t3ZWVrMDNdIC0gZGF0YXNldC9lbXBfc3VwZXJ2aXNv
+ci5jc3aUaAtOaAxOaA1oDmgPaA5oEE51YmgGKYGUfZQoaAmMfEU6L0hVRlMvT25lRHJpdmUgLSDt
+lZzqta3smbjqta3slrTrjIDtlZnqtZAvRnJvbV9Ecm9wYm94LzIwMjVfMDFfU3ByaW5nXy9NVEkg
+VUtQL2RhdGFzZXQvW3dlZWswM10gLSBkYXRhc2V0L3N0dWRlbnRfZGF0YS5jc3aUaAtOaAxOaA1o
+DmgPaA5oEE51YmgGKYGUfZQoaAmMWkM6L1VzZXJzL+ybkO2YuOqyvS9BcHBEYXRhL0xvY2FsL1By
+b2dyYW1zL09yYW5nZS9MaWIvc2l0ZS1wYWNrYWdlcy9PcmFuZ2UvZGF0YXNldHMvem9vLnRhYpRo
+C2gdaAyMB3pvby50YWKUaA1oDmgPaA5oEE51YmgGKYGUfZQoaAmMXkM6L1VzZXJzL+ybkO2YuOqy
+vS9BcHBEYXRhL0xvY2FsL1Byb2dyYW1zL09yYW5nZS9MaWIvc2l0ZS1wYWNrYWdlcy9PcmFuZ2Uv
+ZGF0YXNldHMvdGl0YW5pYy50YWKUaAtoHWgMjAt0aXRhbmljLnRhYpRoDWgOaA9oDmgQTnViZYwL
+cmVjZW50X3VybHOUXZSME3NhdmVkV2lkZ2V0R2VvbWV0cnmUQ0IB2dDLAAMAAP/////////5AAAG
+AAAAAzAAAAAAAAAAFwAABf8AAAMvAAAAAAIAAAAGAAAAAAAAAAAXAAAF/wAAAy+UjAtzaGVldF9u
+YW1lc5R9lIwGc291cmNllEsAjAN1cmyUaA6MDWRvbWFpbl9lZGl0b3KUfZSMC19fdmVyc2lvbl9f
+lEsBjBBjb250ZXh0X3NldHRpbmdzlF2UKIwVb3Jhbmdld2lkZ2V0LnNldHRpbmdzlIwHQ29udGV4
+dJSTlCmBlH2UKIwGdmFsdWVzlH2UKIwJdmFyaWFibGVzlF2UaDV9lGhBXZQoXZQojAp0b3RhbF9i
+aWxslIwUT3JhbmdlLmRhdGEudmFyaWFibGWUjBJDb250aW51b3VzVmFyaWFibGWUk5RLAGgOiGVd
+lCiMA3RpcJRoSUsAaA6IZV2UKIwDc2V4lGhHjBBEaXNjcmV0ZVZhcmlhYmxllJOUSwCMDEZlbWFs
+ZSwgTWFsZZSJZV2UKIwGc21va2VylGhPSwCMB05vLCBZZXOUiWVdlCiMA2RheZRoT0sAjBNGcmks
+IFNhdCwgU3VuLCBUaHVylIllXZQojAR0aW1llGhPSwCMDURpbm5lciwgTHVuY2iUiWVdlCiMBHNp
+emWUaElLAGgOiGVlc2g3SwF1jAphdHRyaWJ1dGVzlCiMCnRvdGFsX2JpbGyUSwKGlIwDdGlwlEsC
+hpSMA3NleJRdlCiMBkZlbWFsZZSMBE1hbGWUZYaUjAZzbW9rZXKUXZQojAJOb5SMA1llc5RlhpSM
+A2RheZRdlCiMA0ZyaZSMA1NhdJSMA1N1bpSMBFRodXKUZYaUjAR0aW1llF2UKIwGRGlubmVylIwF
+THVuY2iUZYaUjARzaXpllEsChpR0lIwFbWV0YXOUKYwKY2xhc3NfdmFyc5QpjBJtb2RpZmllZF92
+YXJpYWJsZXOUXZR1Ymg8KYGUfZQoaD99lChoQV2UaDV9lGhBXZRdlCiMM3RvdGFsX2JpbGwsInRp
+cCIsInNleCIsInNtb2tlciIsImRheSIsInRpbWUiLCJzaXplIpRoR4wOU3RyaW5nVmFyaWFibGWU
+k5RLAmgOiWVhc2g3SwF1aFwpaHpohUsDhpSFlGh7KWh8XZR1Ymg8KYGUfZQoaD99lChoQV2UaDV9
+lGhBXZQoXZQojAJJRJRoSUsAaA6IZV2UKIwERGF0YZRoSUsAaA6IZV2UKIwGU2FsYXJ5lGhJSwBo
+DohlZXNoN0sBdWhcjAJJRJRLAoaUjAREYXRhlEsChpSMBlNhbGFyeZRLAoaUh5RoeiloeylofF2U
+dWJldS4=
+</properties>
+		<properties node_id="1" format="pickle">gASVHQIAAAAAAAB9lCiMB2NvbXBhcmWUSwKMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjBNvcmRlcl9i
+eV9pbXBvcnRhbmNllImMHG9yZGVyX2dyb3VwaW5nX2J5X2ltcG9ydGFuY2WUiYwTc2F2ZWRXaWRn
+ZXRHZW9tZXRyeZRDQgHZ0MsAAwAAAAADAAAAAAAAAAX/AAADLwAAAwEAAAAeAAAF/gAAAy4AAAAA
+AAAAAAYAAAADAQAAAB4AAAX+AAADLpSMEHNob3dfYW5ub3RhdGlvbnOUiIwLc2hvd19sYWJlbHOU
+iIwNc2lnX3RocmVzaG9sZJRHP6mZmZmZmZqMCnNvcnRfZnJlcXOUiYwIc3RhdHRlc3SUSwCMCXN0
+cmV0Y2hlZJSIjAtfX3ZlcnNpb25fX5RLAYwQY29udGV4dF9zZXR0aW5nc5RdlIwVb3Jhbmdld2lk
+Z2V0LnNldHRpbmdzlIwHQ29udGV4dJSTlCmBlH2UKIwGdmFsdWVzlH2UKIwJYXR0cmlidXRllIwD
+dGlwlEtmhpSMCWdyb3VwX3ZhcpROSv7///+GlIwJc2VsZWN0aW9ulClK/v///4aUaA1LAXWMCmF0
+dHJpYnV0ZXOUfZQojAp0b3RhbF9iaWxslEsCjAN0aXCUSwKMA3NleJRLAYwGc21va2VylEsBjANk
+YXmUSwGMBHRpbWWUSwGMBHNpemWUSwJ1jAVtZXRhc5R9lHViYXUu
+</properties>
+		<properties node_id="2" format="pickle">gASVFAIAAAAAAAB9lCiMCmF1dG9fYXBwbHmUiIwSY29udHJvbEFyZWFWaXNpYmxllIiMEGN1bXVs
+YXRpdmVfZGlzdHKUiYwTZml0dGVkX2Rpc3RyaWJ1dGlvbpRLAIwJaGlkZV9iYXJzlImMDWtkZV9z
+bW9vdGhpbmeUSwqME3NhdmVkV2lkZ2V0R2VvbWV0cnmUQ0IB2dDLAAMAAAAAAI8AAACSAAAD5QAA
+ApAAAACQAAAAsAAAA+QAAAKPAAAAAAAAAAAGAAAAAJAAAACwAAAD5AAAAo+UjApzaG93X3Byb2Jz
+lImMDHNvcnRfYnlfZnJlcZSJjA9zdGFja2VkX2NvbHVtbnOUiYwLX192ZXJzaW9uX1+USwKMEGNv
+bnRleHRfc2V0dGluZ3OUXZSMFW9yYW5nZXdpZGdldC5zZXR0aW5nc5SMB0NvbnRleHSUk5QpgZR9
+lCiMBnZhbHVlc5R9lCiMBGN2YXKUTkr+////hpSMDm51bWJlcl9vZl9iaW5zlEsCSv7///+GlIwN
+c2VsZWN0ZWRfYmFyc5SPlEr+////hpSMA3ZhcpSMA3RpcJRLZoaUaAxLAnWMCmF0dHJpYnV0ZXOU
+fZQojAp0b3RhbF9iaWxslEsCjAN0aXCUSwKMA3NleJRLAYwGc21va2VylEsBjANkYXmUSwGMBHRp
+bWWUSwGMBHNpemWUSwJ1jAVtZXRhc5R9lHViYXUu
+</properties>
+	</node_properties>
+	<session_state>
+		<window_groups />
+	</session_state>
+</scheme>
